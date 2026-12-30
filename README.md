@@ -1,6 +1,6 @@
 *This project has been created as part of the 42 curriculum by hjacinto, ajoao.*
 
-# Push_Swap
+# push_swap
 
 ## Description
 
